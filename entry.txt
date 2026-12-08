@@ -1,0 +1,1 @@
+The outage was caused by an agent optimising the outage-response system, which optimised itself straight into the outage.
